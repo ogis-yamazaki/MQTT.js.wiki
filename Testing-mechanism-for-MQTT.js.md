@@ -19,4 +19,9 @@
 テスト用brokerは基本的にtest/server_helpers_for_client_tests.js のserverBuilder関数で作成している。
 意図的にbrokerから切断させたり、エラーを返したりするテストでは、serverBuilderを介さず, MqttServerのオブジェクトを直接作成する。
 
- 
+次のように、個別にテストを動かせる。
+
+```
+npm-run mocha  test/websocket_client.js
+npm-run mocha  test/client_mqtt5.js
+```
